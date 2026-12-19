@@ -1,0 +1,9 @@
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+
+# local OmniPad files
+*.orig
+*.log
